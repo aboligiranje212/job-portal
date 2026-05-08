@@ -1,0 +1,157 @@
+{
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Frontend Developer",
+      "industry": "Technology",
+      "payscale": "$80,000 - $100,000",
+      "experience_required": 2,
+      "expected_joining_date": "2026-06-15"
+    },
+    {
+      "id": "3",
+      "title": "Full Stack Engineer",
+      "industry": "Technology",
+      "payscale": "$100,000 - $140,000",
+      "experience_required": 4,
+      "expected_joining_date": "2026-08-01"
+    },
+    {
+      "id": "4",
+      "title": "UI/UX Designer",
+      "industry": "Technology",
+      "payscale": "$70,000 - $95,000",
+      "experience_required": 2,
+      "expected_joining_date": "2026-06-25"
+    },
+    {
+      "id": "5",
+      "title": "Marketing Manager",
+      "industry": "Marketing",
+      "payscale": "$60,000 - $90,000",
+      "experience_required": 3,
+      "expected_joining_date": "2026-07-01"
+    },
+    {
+      "id": "6",
+      "title": "SEO Specialist",
+      "industry": "Marketing",
+      "payscale": "$50,000 - $75,000",
+      "experience_required": 1,
+      "expected_joining_date": "2026-05-30"
+    },
+    {
+      "id": "7",
+      "title": "Content Writer",
+      "industry": "Marketing",
+      "payscale": "$45,000 - $65,000",
+      "experience_required": 1,
+      "expected_joining_date": "2026-06-12"
+    },
+    {
+      "id": "8",
+      "title": "Financial Analyst",
+      "industry": "Finance",
+      "payscale": "$70,000 - $110,000",
+      "experience_required": 2,
+      "expected_joining_date": "2026-07-15"
+    },
+    {
+      "id": "9",
+      "title": "Investment Banker",
+      "industry": "Finance",
+      "payscale": "$120,000 - $180,000",
+      "experience_required": 5,
+      "expected_joining_date": "2026-09-01"
+    },
+    {
+      "id": "10",
+      "title": "Accountant",
+      "industry": "Finance",
+      "payscale": "$55,000 - $80,000",
+      "experience_required": 2,
+      "expected_joining_date": "2026-06-05"
+    },
+    {
+      "id": "11",
+      "title": "Nurse",
+      "industry": "Healthcare",
+      "payscale": "$50,000 - $85,000",
+      "experience_required": 2,
+      "expected_joining_date": "2026-07-20"
+    },
+    {
+      "id": "12",
+      "title": "Doctor",
+      "industry": "Healthcare",
+      "payscale": "$150,000 - $250,000",
+      "experience_required": 6,
+      "expected_joining_date": "2026-10-01"
+    },
+    {
+      "id": "13",
+      "title": "Pharmacist",
+      "industry": "Healthcare",
+      "payscale": "$90,000 - $120,000",
+      "experience_required": 3,
+      "expected_joining_date": "2026-08-18"
+    },
+    {
+      "id": "14",
+      "title": "School Teacher",
+      "industry": "Education",
+      "payscale": "$40,000 - $60,000",
+      "experience_required": 1,
+      "expected_joining_date": "2026-06-01"
+    },
+    {
+      "id": "15",
+      "title": "Professor",
+      "industry": "Education",
+      "payscale": "$80,000 - $130,000",
+      "experience_required": 5,
+      "expected_joining_date": "2026-09-12"
+    },
+    {
+      "id": "16",
+      "title": "HR Manager",
+      "industry": "Consulting",
+      "payscale": "$65,000 - $95,000",
+      "experience_required": 3,
+      "expected_joining_date": "2026-07-28"
+    },
+    {
+      "id": "17",
+      "title": "Business Analyst",
+      "industry": "Consulting",
+      "payscale": "$75,000 - $105,000",
+      "experience_required": 2,
+      "expected_joining_date": "2026-08-08"
+    },
+    {
+      "id": "18",
+      "title": "Warehouse Manager",
+      "industry": "Logistics",
+      "payscale": "$55,000 - $85,000",
+      "experience_required": 3,
+      "expected_joining_date": "2026-06-22"
+    },
+    {
+      "id": "19",
+      "title": "Retail Store Manager",
+      "industry": "Retail",
+      "payscale": "$50,000 - $75,000",
+      "experience_required": 2,
+      "expected_joining_date": "2026-07-05"
+    },
+    {
+      "id": "20",
+      "title": "Real Estate Agent",
+      "industry": "Real Estate",
+      "payscale": "$60,000 - $150,000",
+      "experience_required": 1,
+      "expected_joining_date": "2026-08-30"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
